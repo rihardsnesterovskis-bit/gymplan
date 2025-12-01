@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GYM Planotājs</title>
+
+  <style>
+    body { margin: 0; font-family: Arial; background: #000; }
+    .header { display: flex; justify-content: space-between; padding: 25px 40px; background: #000; color: white; }
+    .title-box { display: flex; align-items: center; gap: 15px; font-size: 55px; font-weight: bold; }
+    .title-box span:first-child { color: #ff8c00; }
+    .title-highlight { background: #fff; padding: 8px 25px; color: #000; border-radius: 12px; }
+
+    .form-section { background: #ff8c00; padding: 55px 20px; text-align: center; }
+    .form-row { display: flex; justify-content: center; gap: 40px; margin: 35px 0; font-size: 40px; font-weight: bold; color: black; }
+    input { width: 600px; height: 70px; border-radius: 15px; border: none; padding: 10px 25px; font-size: 30px; }
+
+    .submit-box { display: flex; justify-content: center; padding: 40px 0; background: black; }
+    .submit-btn { padding: 20px 70px; font-size: 40px; font-weight: bold; border: none; border-radius: 15px; background: #fff; cursor: pointer; }
+
+    img { display: block; margin: 0 auto; padding: 30px 0; }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <div class="title-box">
+      <span>GYM</span>
+      <span class="title-highlight">Planotājs</span>
+    </div>
+  </div>
+
+  <form method="POST" action="/plan">
+
+  <div class="form-section">
+    <div class="form-row">
+      <label>Lietotājvārds</label>
+      <input name="lietotajs" type="text" placeholder="Ievadīt atbildi" required />
+    </div>
+
+    <div class="form-row">
+      <label>Treniņu mērķis</label>
+      <input name="merkis" type="text" placeholder="muskuļu masa / notievēšana / izturība" required />
+    </div>
+
+    <div class="form-row">
+      <label>Cik reizes nedēļā</label>
+      <input name="dienas" type="number" min="1" max="6" required />
+    </div>
+  </div>
+
+  <div class="submit-box">
+    <button class="submit-btn" type="submit">Iesniegt atbildes</button>
+  </div>
+
+  </form>
+
+  <img src="https://i.pinimg.com/originals/bb/e2/af/bbe2afb9f179c5884cf4df5337561a21.jpg" height="400px" />
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8" />
+<title>Treniņu plāns</title>
+
+<style>
+  body { margin: 0; font-family: Arial; background: #000; }
+  .header { padding: 40px 50px; background: #000; color: white; display: flex; justify-content: center; }
+  .title-box { display: flex; gap: 10px; font-size: 40px; font-weight: bold; }
+  .title-box span:first-child { color: #ff8c00; }
+  .title-highlight { background: #fff; padding: 10px 20px; border-radius: 10px; color: #000; }
+
+  .container { background: #fff; margin: 30px auto; border-radius: 10px; width: 90vw; max-width: 1400px; overflow: hidden; }
+  .days-header { display: flex; background: #f58d00; padding: 20px 0; font-size: 28px; font-weight: bold; color: black; justify-content: space-around; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); background: #f58d00; color: black; font-size: 26px; text-align: center; }
+  .grid div { border: 1px solid #fff; padding: 30px 10px; }
+  .page-image { display: block; margin: 0 auto; padding: 40px 0; }
+</style>
+
+</head>
+<body>
+
+  <div class="header">
+    <div class="title-box">
+      <span>GYM</span>
+      <span class="title-highlight">Plāns</span>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="days-header">
+      <div>1. Diena</div>
+      <div>2. Diena</div>
+      <div>3. Diena</div>
+    </div>
+
+    <div class="grid">
+
+      <!-- Vingrinājumi -->
+      {% for d in plan %}
+        <div>
+          {% for v in d.vingrinajumi %}
+            {{ v }}<br>
+          {% endfor %}
+        </div>
+      {% endfor %}
+
+      <!-- Atkārtojumi -->
+      {% for d in plan %}
+        <div>
+          {% for atk in d.atk %}
+            {{ atk }}<br>
+          {% endfor %}
+        </div>
+      {% endfor %}
+
+      <!-- Video sadaļa -->
+      {% for d in plan %}
+        <div>Drīzumā</div>
+      {% endfor %}
+
+    </div>
+  </div>
+
+  <img class="page-image" src="https://i.pinimg.com/originals/bb/e2/af/bbe2afb9f179c5884cf4df5337561a21.jpg" height="400px" />
+
+</body>
+</html>
