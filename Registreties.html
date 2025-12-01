@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reģistrēšanās</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      padding: 40px 50px;       /* Lielāks kā tavā, kā manā 3. kodā */
+      background: #000;
+      color: white;
+    }
+
+    /* Vienas rindas virsraksts — izmērs kā manā 3. versijā */
+    .title-line {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 55px;          /* Liels virsraksts */
+      font-weight: bold;
+    }
+
+    .title-line .gym {
+      color: #ff8c00;
+    }
+
+    .title-line .highlight {
+      background: #fff;
+      padding: 10px 25px;
+      border-radius: 12px;
+      color: black;
+    }
+
+    .title-line .reg {
+      color: #ff8c00;
+    }
+
+    /* ===== ORANŽAIS BLOKS ===== */
+    .form-section {
+      background: #ff8c00;
+      padding: 60px 20px;       /* Liels kā manā 3. dizainā */
+      text-align: center;
+    }
+
+    /* Formas rindu izmēri (pielāgoti manam 3. kodam) */
+    .form-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      margin: 40px 0;          /* Lielākas atstarpes */
+      font-size: 40px;          /* Teksta izmērs kā manā kodā */
+      font-weight: bold;
+      color: black;
+    }
+
+    /* Lielie baltie inputi (600 × 70 px) */
+    input {
+      width: 600px;
+      height: 70px;
+      border-radius: 15px;
+      border: none;
+      padding: 0 25px;
+      font-size: 30px;
+      box-sizing: border-box;
+    }
+
+    /* ===== POGA ===== */
+    .submit-box {
+      background: #000;
+      padding: 45px 0;
+      text-align: center;
+    }
+
+    .submit-btn {
+      padding: 20px 70px;
+      font-size: 40px;
+      font-weight: bold;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      background: #fff;
+    }
+
+    .submit-btn:hover {
+      background: #e6e6e6;
+    }
+
+    img {
+      display: block;
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="title-line">
+      <span class="gym">GYM</span>
+      <span class="highlight">Planotājs</span>
+      <span class="reg">Reģistrēšanās</span>
+    </div>
+  </div>
+
+  <!-- ORANŽAIS BLOKS -->
+  <div class="form-section">
+
+    <div class="form-row">
+      <label>Lietotājvārds</label>
+      <input type="text" placeholder="Ievadīt atbildi" />
+    </div>
+
+    <div class="form-row">
+      <label>Ēpasts</label>
+      <input type="text" placeholder="Ievadīt atbildi" />
+    </div>
+
+    <div class="form-row">
+      <label>Parole</label>
+      <input type="text" placeholder="Ievadīt atbildi" />
+    </div>
+
+  </div>
+
+  <!-- POGA -->
+  <div class="submit-box">
+    <button class="submit-btn">Reģistrēties!</button>
+  </div>
+
+  <!-- BILDE -->
+  <img src="https://i.pinimg.com/originals/bb/e2/af/bbe2afb9f179c5884cf4df5337561a21.jpg" height="400px" />
+
+</body>
+</html>

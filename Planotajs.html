@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Treniņu plāns</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #000;
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    padding: 40px 50px;
+    background: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .title-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 40px;
+    font-weight: bold;
+  }
+
+  .title-box span:first-child {
+    color: #ff8c00;
+  }
+
+  .title-highlight {
+    background: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #000;
+  }
+
+  /* LOGO attēli headerā */
+  .logos {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .logos img {
+    height: 80px; /* lielāks izmērs */
+    max-width: 100%;
+  }
+
+  /* ===== TABULA ===== */
+  .container {
+    background: #fff;
+    margin: 30px auto 50px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 90vw;
+    max-width: 1400px;
+  }
+
+  .days-header {
+    display: flex;
+    background: #f58d00;
+    padding: 20px 0;
+    font-weight: bold;
+    font-size: 28px;
+    border-radius: 10px 10px 0 0;
+    justify-content: space-around;
+    color: black;
+  }
+
+  .days-header div {
+    flex: 1;
+    text-align: center;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: #f58d00;
+    color: black;
+    font-weight: bold;
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .grid div {
+    border: 1px solid #fff;
+    padding: 50px 10px;
+    box-sizing: border-box;
+  }
+
+  .grid > div:nth-child(-n+3) {
+    font-size: 36px;
+    padding: 60px 10px;
+  }
+
+  /* Responsīvie labojumi */
+  @media (max-width: 900px) {
+    .title-box { font-size: 32px; flex-wrap: wrap; }
+    .days-header { font-size: 22px; padding: 15px 0; }
+    .grid { font-size: 24px; }
+    .grid div { padding: 35px 10px; }
+    .grid > div:nth-child(-n+3) { font-size: 28px; padding: 40px 10px; }
+  }
+
+  @media (max-width: 500px) {
+    .header { justify-content: center; gap: 15px; }
+    .title-box { font-size: 24px; flex-direction: column; gap: 5px; text-align: center; }
+    .days-header { font-size: 18px; }
+    .grid { font-size: 20px; grid-template-columns: 1fr; }
+    .grid div { padding: 25px 10px; border-width: 0 0 1px 0; }
+    .grid > div:nth-child(-n+3) { font-size: 22px; padding: 30px 10px; }
+  }
+
+  /* Lappuses bilde */
+  .page-image {
+    display: block;
+    margin: 0 auto;
+    padding: 40px 0;
+  }
+
+</style>
+</head>
+<body>
+
+  <!-- HEADER ar bildēm -->
+  <div class="header">
+    <div class="title-box">
+      <span>GYM</span>
+      <span class="title-highlight">Planotājs</span>
+    </div>
+    <div class="logos">
+    </div>
+  </div>
+
+  <!-- TABULA -->
+  <div class="container">
+    <div class="days-header">
+      <div>1.Diena</div>
+      <div>2.Diena</div>
+      <div>3.Diena</div>
+    </div>
+    <div class="grid">
+      <div>Kādi<br>vingrinājumi?</div>
+      <div>Kādi<br>vingrinājumi?</div>
+      <div>Kādi<br>vingrinājumi?</div>
+
+      <div>Cik reizes jadara<br>katrs vingrinājums</div>
+      <div>Cik reizes jadara<br>katrs vingrinājums</div>
+      <div>Cik reizes jadara<br>katrs vingrinājums</div>
+
+      <div>Video<br>pamācība</div>
+      <div>Video<br>pamācība</div>
+      <div>Video<br>pamācība</div>
+    </div>
+  </div>
+
+  <!-- Lappuses bilde -->
+  <img class="page-image" src="https://i.pinimg.com/originals/bb/e2/af/bbe2afb9f179c5884cf4df5337561a21.jpg" height="400px" />
+
+</body>
+</html>
